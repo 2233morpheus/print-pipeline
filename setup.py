@@ -4,7 +4,7 @@ setup(
     name="g1-print-pipeline",
     version="0.1.0",
     description="3D print optimization toolkit: FEM analysis, ML material selection, advanced slicing",
-    author="Khaled Majed",
+    author="Khaled Elmajed",
     author_email="",
     url="https://github.com/2233morpheus/print-pipeline",
     packages=find_packages(),

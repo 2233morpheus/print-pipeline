@@ -164,6 +164,6 @@ MIT License. See [LICENSE](LICENSE).
 
 ## Author
 
-**Khaled Majed** ([@2233morpheus](https://github.com/2233morpheus))
+**Khaled Elmajed** ([@2233morpheus](https://github.com/2233morpheus))
 
 Built with [G1 Maker Agent](https://github.com/2233morpheus) - an AI-powered 3D printing assistant.
