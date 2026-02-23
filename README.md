@@ -157,6 +157,30 @@ Comprehensive guides in [`docs/`](docs/):
 - **scikit-image** - Contour extraction, marching squares
 - **matplotlib** - Visualization fallback
 - **Pillow** - Image processing
+- [ ] Automated print monitoring and alerts
+- [ ] Timelapse recording
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
+---
+
+**Built by Khaled, part of the Lightyear project**
+
+Lightyear is an end-to-end photo-to-3D printing platform combining design, optimization, monitoring, and remote control into one seamless workflow.
+
+- [lightyear](https://github.com/2233morpheus/lightyear) — User-facing pipeline
+- [print-pipeline](https://github.com/2233morpheus/print-pipeline) — Design & optimization
+- [print-monitor](https://github.com/2233morpheus/print-monitor) — AI failure detection
+- [octoprint-remote](https://github.com/2233morpheus/octoprint-remote) — Remote infrastructure
+## Author
+
+**Khaled Elmajed** ([@2233morpheus](https://github.com/2233morpheus))
+
+Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
+Attach files by dragging & dropping, selecting or pasting them.
+
+
 
 ## License
 
